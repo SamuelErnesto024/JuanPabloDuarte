@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Pablo Duarte | Biografía Completa Universitaria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --dr-blue: #0038A8; 
+            --dr-red: #CE1126;  
+            --dr-white: #FFFFFF;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+        .accent-font { font-family: 'Cinzel', serif; }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--dr-blue) 0%, #001f5c 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-pattern {
+            position: absolute;
+            inset: 0;
+            opacity: 0.1;
+            background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+
+        .btn-primary {
+            background-color: var(--dr-red);
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 15px -3px rgba(206, 17, 38, 0.3);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            background-color: #b00e20;
+            box-shadow: 0 20px 25px -5px rgba(206, 17, 38, 0.4);
+        }
+
+        .video-container {
+            border: 12px solid white;
+            border-radius: 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.2);
+            background: #000;
+        }
+
+        .img-frame {
+            border: 8px solid white;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .bio-card {
+            background: white;
+            border-left: 6px solid var(--dr-blue);
+            transition: transform 0.3s ease;
+        }
+        .bio-card:hover {
+            transform: translateX(10px);
+            border-left-color: var(--dr-red);
+        }
+
+        .section-tag {
+            background: rgba(206, 17, 38, 0.1);
+            color: var(--dr-red);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navegación -->
+    <nav class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-[#0038A8] flex items-center justify-center rounded">
+                    <i data-lucide="shield" class="text-white w-5 h-5"></i>
+                </div>
+                <span class="accent-font text-lg font-black text-[#0038A8] tracking-tighter">CÁTEDRA<span class="text-[#CE1126]">DUARTE</span></span>
+            </div>
+            <div class="hidden md:flex gap-8 font-bold text-[10px] uppercase tracking-widest text-gray-500">
+                <a href="#biografia" class="hover:text-[#0038A8] transition-colors">Biografía Detallada</a>
+                <a href="#multimedia" class="hover:text-[#0038A8] transition-colors">Video</a>
+                <a href="#himno" class="hover:text-[#0038A8] transition-colors">Himno</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero-section pt-40 pb-32 px-6 text-center">
+        <div class="hero-pattern"></div>
+        <div class="container mx-auto relative z-10">
+            <h1 class="accent-font text-6xl md:text-9xl text-white font-black mb-4 drop-shadow-md">
+                DUARTE
+            </h1>
+            <p class="text-blue-100 text-lg md:text-2xl font-light max-w-2xl mx-auto mb-10 tracking-[0.2em] uppercase">
+                Biografía del Padre de la Patria
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#biografia" class="btn-primary text-white px-8 py-4 rounded-xl font-bold uppercase text-xs tracking-widest flex items-center justify-center gap-2">
+                    Comenzar Lectura
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Biografía Completa -->
+    <section id="biografia" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="section-tag mb-4 inline-block">Vida de Juan Pablo Duarte</span>
+                <h2 class="accent-font text-4xl md:text-6xl font-black text-[#0038A8]">CRONOLOGÍA HISTÓRICA</h2>
+                <div class="w-24 h-1.5 bg-[#CE1126] mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-12">
+                
+                <!-- Columna Izquierda: Imagen y Datos -->
+                <div class="lg:col-span-1">
+                    <div class="sticky top-28">
+                        <!-- ETIQUETA IMAGEN -->
+                        <img src="recursos/imagen/Juan.jpg" 
+                             alt="Retrato oficial de Juan Pablo Duarte" 
+                             class="w-full rounded-[2rem] img-frame mb-8">
+                        
+                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                            <h4 class="font-black text-[#0038A8] uppercase text-xs tracking-widest mb-4 border-b pb-2">Datos Generales</h4>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex justify-between"><strong>Nombre:</strong> <span>Juan Pablo Duarte y Díez</span></li>
+                                <li class="flex justify-between"><strong>Nacimiento:</strong> <span>26 de enero, 1813</span></li>
+                                <li class="flex justify-between"><strong>Lugar:</strong> <span>Santo Domingo</span></li>
+                                <li class="flex justify-between"><strong>Fallecimiento:</strong> <span>15 de julio, 1876</span></li>
+                                <li class="flex justify-between"><strong>Profesión:</strong> <span>Político, Filósofo, Militar</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Texto Biográfico -->
+                <div class="lg:col-span-2 space-y-8">
+                    
+                    <!-- Bloque 1 -->
+                    <div class="bio-card p-8 rounded-2xl shadow-sm">
+                        <h3 class="accent-font text-2xl font-black text-[#CE1126] mb-4">I. Infancia y Juventud</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            Hijo de Juan José Duarte, un comerciante español, y Manuela Díez, una dominicana de El Seibo. Duarte creció en una época de gran inestabilidad política. A los 15 años fue enviado a estudiar a Europa, pasando por Estados Unidos, Inglaterra, Francia y España. Este viaje fue decisivo: en el viejo continente absorbió las ideas del liberalismo, el romanticismo y el nacionalismo que bullían en la época.
+                        </p>
+                    </div>
+
+                    <!-- Bloque 2 -->
+                    <div class="bio-card p-8 rounded-2xl shadow-sm">
+                        <h3 class="accent-font text-2xl font-black text-[#CE1126] mb-4">II. La Trinitaria y la Estrategia</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            Al regresar a Santo Domingo en 1832, Duarte comenzó a reclutar a jóvenes intelectuales. El 16 de julio de 1838 fundó la sociedad secreta <strong>La Trinitaria</strong>. Su lema era "Dios, Patria y Libertad". Duarte no solo planeó la insurrección armada, sino que diseñó los símbolos patrios: la bandera, el escudo y el concepto de una nación democrática e independiente de toda potencia extranjera.
+                        </p>
+                    </div>
+
+                    <!-- Bloque 3 -->
+                    <div class="bio-card p-8 rounded-2xl shadow-sm">
+                        <h3 class="accent-font text-2xl font-black text-[#CE1126] mb-4">III. El Proceso de Independencia</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            Debido a la persecución de las autoridades haitianas, Duarte tuvo que salir al exilio en 1843, dejando la dirección del movimiento en manos de Francisco del Rosario Sánchez y Matías Ramón Mella. Aunque no estuvo presente físicamente la noche del 27 de febrero de 1844, su ideología fue el motor que impulsó el trabucazo y la proclamación en la Puerta del Conde.
+                        </p>
+                    </div>
+
+                    <!-- Bloque 4 -->
+                    <div class="bio-card p-8 rounded-2xl shadow-sm">
+                        <h3 class="accent-font text-2xl font-black text-[#CE1126] mb-4">IV. Exilio y Años Finales</h3>
+                        <p class="leading-relaxed text-gray-700">
+                            Tras la independencia, Duarte regresó triunfante, pero pronto surgieron conflictos con los sectores conservadores liderados por Pedro Santana. Duarte fue declarado "traidor a la patria" y expulsado del país. Pasó la mayor parte de su vida restante en Venezuela. Regresó brevemente durante la Guerra de la Restauración para ofrecer sus servicios, pero fue enviado nuevamente en misión diplomática. Murió en la pobreza en Caracas el 15 de julio de 1876.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Video -->
+    <section id="multimedia" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="accent-font text-4xl md:text-6xl text-white font-black mb-12">Recurso <span class="text-[#CE1126]">Visual</span></h2>
+            <div class="max-w-5xl mx-auto">
+                <div class="video-container">
+                    <!-- ETIQUETA VIDEO -->
+                    <video controls class="w-full rounded-[1.5rem]" poster="https://images.unsplash.com/photo-1590159441804-97217596041a?auto=format&fit=crop&q=80">
+                        <source src="recursos/video/WhatsApp Video 2026-01-21 at 8.28.54 PM.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                </div>
+                <p class="mt-6 text-gray-400 font-bold uppercase tracking-widest text-sm">Historia de la Fundación de la República</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Himno a Duarte -->
+    <section id="himno" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="text-center mb-16">
+                <span class="section-tag mb-4 inline-block">Homenaje Musical</span>
+                <h2 class="accent-font text-4xl md:text-6xl font-black text-[#0038A8]">HIMNO A DUARTE</h2>
+                <div class="w-24 h-1.5 bg-[#CE1126] mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="bg-slate-50 rounded-[3rem] overflow-hidden shadow-xl border border-gray-100">
+                <!-- Área del Reproductor de Audio -->
+                <div class="bg-[#0038A8] p-10 text-white flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div class="flex items-center gap-6">
+                        <div class="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center backdrop-blur-sm">
+                            <i data-lucide="music-2" class="text-white w-8 h-8"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-black text-xl uppercase tracking-tighter">Himno Oficial</h3>
+                            <p class="text-blue-200 text-xs font-bold uppercase tracking-widest">Interpretación Solemne</p>
+                        </div>
+                    </div>
+                    <!-- ETIQUETA AUDIO -->
+                    <div class="w-full md:w-1/2">
+                        <audio controls class="w-full">
+                            <source src="recursos/audio/Himno a Juan Pablo Duarte(LETRAS).mp4" type="audio/mpeg">
+                            Tu navegador no soporta el audio.
+                        </audio>
+                    </div>
+                </div>
+
+                <!-- Letras -->
+                <div class="p-10 md:p-16 grid md:grid-cols-2 gap-12">
+                    <div class="space-y-6">
+                        <p class="text-gray-700 italic leading-relaxed text-lg border-l-4 border-[#0038A8] pl-6">
+                            En la fragua del honor y el deber<br>
+                            donde el alma templó su entereza,<br>
+                            se forjó la sagrada grandeza<br>
+                            que la patria nos dio por querer.
+                        </p>
+                        <p class="text-gray-700 italic leading-relaxed text-lg border-l-4 border-[#0038A8] pl-6">
+                            Noble Padre que el bien nos legaste,<br>
+                            con tu fe y tu valor de guerrero,<br>
+                            por el triunfo del bien que lograste<br>
+                            hoy te aclama tu pueblo entero.
+                        </p>
+                    </div>
+                    <div class="bg-red-50 p-8 rounded-2xl border-l-4 border-[#CE1126]">
+                        <h4 class="font-black text-[#CE1126] mb-4 uppercase tracking-widest text-xs">Coro</h4>
+                        <p class="text-gray-800 font-bold italic leading-relaxed text-xl">
+                            ¡Gloria a Duarte! que el pueblo lo aclama,<br>
+                            ¡Gloria a Duarte! que el pueblo lo quiere,<br>
+                            y en el alma que nunca se muere,<br>
+                            vive siempre su nombre y su fama.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Académico -->
+    <footer class="bg-white border-t border-gray-100 py-12 text-center">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center gap-4 mb-6">
+                <i data-lucide="award" class="text-[#0038A8] w-5 h-5"></i>
+                <i data-lucide="book" class="text-[#CE1126] w-5 h-5"></i>
+                <i data-lucide="history" class="text-[#0038A8] w-5 h-5"></i>
+            </div>
+            <p class="text-[10px] text-gray-400 font-bold uppercase tracking-[0.4em]">Cátedra Juan Pablo Duarte • Proyecto de preparatoria 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        
+        // Animaciones de aparición
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section, .bio-card').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
